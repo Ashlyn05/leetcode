@@ -2,6 +2,7 @@ class Solution:
     def maxArea(self, height: list[int]) -> int:
         l, r = 0, len(height)-1
         m=0
+        
         while l<r:
             w=r-l
             h = min(height[l],height[r])
