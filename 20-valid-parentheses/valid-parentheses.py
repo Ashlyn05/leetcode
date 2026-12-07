@@ -4,5 +4,6 @@ class Solution:
             s=s.replace("()","")
             s=s.replace("[]","")
             s=s.replace("{}","")
+            
         return len(s)==0
 
