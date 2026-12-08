@@ -11,8 +11,5 @@ class Solution:
                 l=mid+1
             else:
                 r=mid-1
-            
-        if l==r<mid:
-            return l+1
-        else:
-            return l
+        
+        return l
